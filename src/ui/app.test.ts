@@ -26,6 +26,7 @@ describe('share text', () => {
     const lines = text.split('\n');
     expect(lines[0]).toBe('Timezonle #42 3/8');
     expect(lines[1]).toBe('⬆️⬇️🟩');
+    expect(lines[2]).toBe('Play here: https://timezonle.vercel.app/');
   });
 
   it('uses compass once direction unlocks, yellow square for first same-zone miss', () => {

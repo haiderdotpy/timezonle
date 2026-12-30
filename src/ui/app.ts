@@ -51,6 +51,7 @@ export function buildShareText(puzzleNumber: number, feedbacks: Feedback[]): str
   const score = feedbacks.some((f) => f.kind === 'correct') ? String(feedbacks.length) : `X`;
   const lines = [`Timezonle #${puzzleNumber} ${score}/${MAX_GUESSES}`];
   if (feedbacks.length > 0) lines.push(feedbacks.map(shareEmojiFor).join(''));
+  lines.push('Play here: https://timezonle.vercel.app/');
   return lines.join('\n');
 }
 

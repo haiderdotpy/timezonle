@@ -42,6 +42,7 @@ Example share result:
 ```
 Timezonle #5 4/8
 🧭🧭🧭🟩
+Play here: https://timezonle.vercel.app/
 ```
 
 ## How it works (technical overview)
